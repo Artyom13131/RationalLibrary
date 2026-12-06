@@ -1,4 +1,3 @@
-"""Обёртки для вызова библиотек рациональных чисел из Python."""
 import ctypes
 from pathlib import Path
 
@@ -37,7 +36,6 @@ def fraction_text(fraction):
 
 
 class BaseLibrary:
-    """Общая часть: загрузка DLL и проверка кодов состояния."""
 
     dll_name = ""
 
@@ -59,7 +57,6 @@ class BaseLibrary:
 
 
 class StaticLibrary(BaseLibrary):
-    """Вариант 1: дроби передаются и возвращаются по значению."""
 
     dll_name = "rational.dll"
 
@@ -96,7 +93,6 @@ class StaticLibrary(BaseLibrary):
 
 
 class DynamicLibrary(BaseLibrary):
-    """Вариант 2: дроби создаются в динамической памяти и освобождаются."""
 
     dll_name = "rational_dyn.dll"
 

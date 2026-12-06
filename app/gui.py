@@ -1,4 +1,3 @@
-"""Графическое окно для работы с рациональными числами."""
 import tkinter as tk
 from tkinter import messagebox
 
@@ -23,7 +22,6 @@ FONT = "Segoe UI"
 
 
 class FractionInput(tk.Frame):
-    """Дробь в виде столбика: числитель, черта, знаменатель."""
 
     def __init__(self, master):
         super().__init__(master, bg=CARD)
@@ -49,7 +47,6 @@ class FractionInput(tk.Frame):
 
 class CalculatorApp(tk.Tk):
     def __init__(self, backends):
-        """backends – список пар (название способа, объект библиотеки)."""
         super().__init__()
         self.backends = backends
         self.title("Рациональные числа")
