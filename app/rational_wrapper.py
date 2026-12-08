@@ -143,3 +143,4 @@ class DynamicLibrary(BaseLibrary):
             for fraction in (left, right, result):
                 if fraction:
                     self.lib.rational_free(fraction)
+
